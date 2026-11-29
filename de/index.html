@@ -13,7 +13,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
-<meta name="theme-color" content="#0f0b08">
+<meta name="theme-color" content="#0B2134">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://piumosso.pl/de/">
@@ -54,10 +54,10 @@
 
 <style>
 :root{
-  --bg:#0f0b08;
-  --bg2:#18120d;
-  --surf:rgba(30,22,16,.88);
-  --surf2:rgba(25,19,14,.95);
+  --bg:#0B2134;
+  --bg2:#102A43;
+  --surf:rgba(18,48,76,.88);
+  --surf2:rgba(14,40,64,.95);
   --ink:#f8f1e5;
   --muted:rgba(248,241,229,.76);
   --muted2:rgba(248,241,229,.58);
@@ -157,13 +157,13 @@ nav{
   top:0;inset:0 0 auto 0;
   z-index:60;
   padding:20px 24px;
-  background:rgba(15,11,8,.72);
+  background:rgba(11,33,52,.72);
   backdrop-filter:blur(18px);
   border-bottom:1px solid rgba(215,11,8,0);
   transition:background .3s, border-color .3s;
 }
 nav.scrolled{
-  background:rgba(15,11,8,.92);
+  background:rgba(11,33,52,.92);
   border-bottom:1px solid rgba(215,180,114,.12);
   padding:14px 24px;
 }
@@ -264,7 +264,7 @@ nav.scrolled{
   position:absolute;
   inset:0;
   background:
-    linear-gradient(to top, rgba(15,11,8,.88) 0%, rgba(15,11,8,.18) 50%, rgba(15,11,8,.35) 100%),
+    linear-gradient(to top, rgba(11,33,52,.88) 0%, rgba(11,33,52,.18) 50%, rgba(11,33,52,.35) 100%),
     radial-gradient(ellipse 80% 50% at 50% 60%, rgba(0,0,0,.3), transparent);
 }
 .hero-content{
@@ -324,7 +324,7 @@ nav.scrolled{
 .btn:hover{opacity:.85;transform:translateY(-1px)}
 .btn-gold{
   background:linear-gradient(160deg,#e4c98a,var(--gold));
-  color:#1a130a;
+  color:#0B2134;
   box-shadow:0 12px 32px rgba(212,176,106,.24);
 }
 .btn-ghost{
@@ -428,7 +428,7 @@ section{
   position:absolute;
   bottom:18px;right:18px;
   padding:8px 14px;
-  background:rgba(15,11,8,.72);
+  background:rgba(11,33,52,.72);
   border:1px solid var(--line);
   border-radius:999px;
   font-size:.72rem;
@@ -505,7 +505,7 @@ section{
   display:flex;
   align-items:center;
   justify-content:center;
-  background:linear-gradient(to right,rgba(12,10,7,.5),transparent 50%,rgba(12,10,7,.3));
+  background:linear-gradient(to right,rgba(9,28,45,.5),transparent 50%,rgba(9,28,45,.3));
 }
 .photo-break-text span{
   font-family:"Cormorant Garamond",serif;
@@ -759,7 +759,7 @@ input,select,textarea{
   transition:border-color .2s,box-shadow .2s;
 }
 input::placeholder,textarea::placeholder{color:rgba(248,241,229,.28)}
-select option{background:#1a130a}
+select option{background:#0B2134}
 input:focus,select:focus,textarea:focus{
   outline:none;
   border-color:rgba(212,176,106,.4);
@@ -843,7 +843,7 @@ footer{
   border-radius:999px;
   font-size:.84rem;
   font-weight:700;
-  color:#1a130a;
+  color:#0B2134;
   letter-spacing:.04em;
   background:linear-gradient(160deg,#e4c98a,var(--gold));
   box-shadow:0 16px 44px rgba(0,0,0,.36);
@@ -897,7 +897,7 @@ footer{
   .wrap,.wrap-wide{width:calc(100% - 32px)}
   h1{font-size:clamp(3rem,13vw,5rem)}
   h2{font-size:clamp(2.2rem,9vw,3.4rem)}
-  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(15,11,8,.96);backdrop-filter:blur(16px);flex-direction:column;padding:18px 24px;gap:14px;border-bottom:1px solid var(--line)}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(11,33,52,.96);backdrop-filter:blur(16px);flex-direction:column;padding:18px 24px;gap:14px;border-bottom:1px solid var(--line)}
   .nav-links.open{display:flex}
   .nav-toggle{display:flex}
   nav.scrolled{padding:10px 16px}
@@ -923,7 +923,7 @@ footer{
 .lang-switch{position:relative}
 .lang-btn{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.78rem;font-weight:700;letter-spacing:.08em;color:var(--muted);cursor:pointer;font-family:"Manrope",sans-serif;transition:border-color .2s,color .2s}
 .lang-btn:hover{color:var(--ink);border-color:var(--gold)}
-.lang-menu{position:absolute;top:calc(100% + 8px);right:0;background:rgba(15,11,8,.97);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:14px;padding:6px;min-width:72px;display:none;flex-direction:column;gap:2px;z-index:100}
+.lang-menu{position:absolute;top:calc(100% + 8px);right:0;background:rgba(11,33,52,.97);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:14px;padding:6px;min-width:72px;display:none;flex-direction:column;gap:2px;z-index:100}
 .lang-menu.open{display:flex}
 .lang-menu a{padding:8px 14px;border-radius:8px;font-size:.82rem;font-weight:700;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
 .lang-menu a:hover,.lang-menu a.active{background:rgba(215,180,114,.1);color:var(--ink);opacity:1}
