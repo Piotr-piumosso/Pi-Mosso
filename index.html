@@ -362,6 +362,35 @@ nav{
   color:var(--ink-faint);
 }
 
+/* ── TRUST / STAFF BAR ── */
+.trust-bar{
+  border-top:1px solid var(--rule-soft);
+  border-bottom:1px solid var(--rule-soft);
+  padding:14px 0;
+  overflow:hidden;
+}
+.trust-inner{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px 18px;
+}
+.trust-item{
+  font-family:"Archivo",Arial,sans-serif;
+  font-size:.7rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  white-space:nowrap;
+  font-weight:600;
+}
+.trust-sep{color:var(--rule);font-size:.7rem}
+@media(max-width:600px){
+  .trust-sep{display:none}
+  .trust-item{font-size:.66rem}
+}
+
 /* ── SECTION BASE ── */
 section{
   padding:clamp(64px,10vw,128px) 0;
@@ -423,6 +452,41 @@ section{
   font-size:.68rem;
   color:var(--ink-faint);
   letter-spacing:.05em;
+}
+
+/* ── UNIQUENESS STRIP ── */
+.about-uniqueness{
+  display:grid;
+  grid-template-columns:1fr auto 1fr auto 1fr;
+  align-items:center;
+  border:1px solid var(--rule);
+  border-top:none;
+  padding:26px 34px;
+}
+.uniqueness-item{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  padding:0 8px;
+}
+.uniqueness-item strong{
+  font-family:"Bodoni Moda",Didot,Georgia,serif;
+  font-size:1.06rem;
+  font-weight:600;
+  color:var(--ink);
+}
+.uniqueness-item span{
+  font-size:.82rem;
+  color:var(--ink-soft);
+  line-height:1.5;
+  max-width:28ch;
+}
+.uniqueness-sep{
+  width:1px;
+  height:42px;
+  background:var(--rule);
+  flex-shrink:0;
+  margin:0 16px;
 }
 
 /* ── ARTISTS ── */
@@ -966,9 +1030,9 @@ footer{
 <header class="hero" id="start">
   <div class="wrap hero-content">
     <div class="staff" aria-hidden="true"></div>
-    <div class="hero-kicker" data-reveal>Duet kameralny · od 2023</div>
+    <div class="hero-kicker" data-reveal>Duet kameralny · Skrzypce, organy, fortepian</div>
     <h1 data-reveal>Più Mosso.</h1>
-    <p class="hero-sub" data-reveal>Duet kameralny Zofii Andersz (skrzypce) i Piotra Górskiego (organy, fortepian). Gramy w kościołach, salach koncertowych i domach kultury - program dobieramy do każdego z tych miejsc osobno.</p>
+    <p class="hero-sub" data-reveal>Muzyka kameralna, która oddycha razem z miejscem, w którym gramy: kościołem, salą koncertową czy domem kultury. Zofia Andersz na skrzypcach, Piotr Górski na organach i fortepianie.</p>
     <div class="hero-actions" data-reveal>
       <a class="btn btn-primary" href="#kontakt">Napisz do nas</a>
       <a class="btn btn-secondary" href="concert-offer-pl.pdf" target="_blank" rel="noopener">Oferta PDF</a>
@@ -983,6 +1047,21 @@ footer{
       <video src="IMG_3283.webm" autoplay muted loop playsinline></video>
     </figure>
     <p class="frontispiece-caption">Più Mosso — nagranie własne</p>
+  </div>
+</div>
+
+<!-- Trust bar -->
+<div class="trust-bar" aria-hidden="true">
+  <div class="wrap trust-inner">
+    <span class="trust-item">Zofia Andersz &amp; Piotr Górski</span>
+    <span class="trust-sep" aria-hidden="true">·</span>
+    <span class="trust-item">Duet kameralny od 2023</span>
+    <span class="trust-sep" aria-hidden="true">·</span>
+    <span class="trust-item">Skrzypce · Organy · Fortepian</span>
+    <span class="trust-sep" aria-hidden="true">·</span>
+    <span class="trust-item">I miejsce — Concorso Internazionale 2025</span>
+    <span class="trust-sep" aria-hidden="true">·</span>
+    <span class="trust-item">Program dopasowany do akustyki miejsca</span>
   </div>
 </div>
 
@@ -1004,17 +1083,33 @@ footer{
         <figcaption>Zofia Andersz · skrzypce &nbsp;·&nbsp; Piotr Górski · organy i fortepian &nbsp;· fot. N. Zhang</figcaption>
       </figure>
     </div>
+    <div class="about-uniqueness" data-reveal>
+      <div class="uniqueness-item">
+        <strong>Organy i skrzypce</strong>
+        <span>W trasie koncertowej po kościołach, salach koncertowych i domach kultury w całej Polsce.</span>
+      </div>
+      <div class="uniqueness-sep"></div>
+      <div class="uniqueness-item">
+        <strong>Program pod miejsce</strong>
+        <span>Repertuar układamy pod akustykę i charakter konkretnej przestrzeni.</span>
+      </div>
+      <div class="uniqueness-sep"></div>
+      <div class="uniqueness-item">
+        <strong>Osobiste zaangażowanie</strong>
+        <span>Każdy koncert przygotowujemy sami, od pierwszej rozmowy po ostatni takt. Piszcie do nas - odpowiadamy tego samego dnia.</span>
+      </div>
+    </div>
     <div class="artists-grid" data-reveal>
       <article class="artist-card">
         <div class="artist-role">Zofia Andersz · skrzypce</div>
         <h3>Gra lekko, pewnie i z wyczuciem sali.</h3>
-        <p>Kształci się pod kierunkiem prof. dr hab. Doroty Kwiecińskiej. Gra na festiwalach kameralnych, w projektach orkiestrowych i na koncertach solowych - repertuar od muzyki klasycznej po filmową.</p>
+        <p>Kształci się pod kierunkiem prof. dr hab. Doroty Kwiecińskiej. Gra na festiwalach kameralnych, w projektach orkiestrowych i na koncertach solowych. Jej repertuar obejmuje muzykę klasyczną, filmową i rozrywkową. Za każdym razem to samo skupienie na brzmieniu.</p>
         <a class="artist-link" href="/zofia/">Oferta solowa →</a>
       </article>
       <article class="artist-card">
         <div class="artist-role">Piotr Górski · organy i fortepian</div>
         <h3>I miejsce Concorso Internazionale 2025. Absolwent z wyróżnieniem.</h3>
-        <p>Zdobywca I miejsca na Concorso Internazionale Don Vincenzo Vitti w Castellana Grotte (2025), III miejsca w Rumi (2024) i I miejsca w Giżycku (2022). Absolwent Akademii Muzycznej w Poznaniu z dyplomem z wyróżnieniem. Chętnie gra w miejscach nietypowych dla organów - nie tylko w kościołach.</p>
+        <p>Zdobywca I miejsca na Concorso Internazionale Don Vincenzo Vitti w Castellana Grotte (2025), III miejsca w Rumi (2024) i I miejsca w Giżycku (2022). Absolwent Akademii Muzycznej w Poznaniu z dyplomem z wyróżnieniem. Szuka projektów, w których klasyczne przygotowanie spotyka się z ciekawym miejscem lub niestandardowym programem.</p>
         <a class="artist-link" href="/piotrgorski/">Oferta solowa →</a>
       </article>
     </div>
@@ -1041,7 +1136,7 @@ footer{
       <article class="offer-card">
         <div class="offer-tag">Koncerty</div>
         <h3>Recitale i wydarzenia artystyczne</h3>
-        <p>Program za każdym razem inny - zależy od sali, w której gramy, i od okazji.</p>
+        <p>Programy budujemy z myślą o akustyce miejsca, charakterze publiczności i dramaturgii całego wieczoru.</p>
         <ul class="offer-list">
           <li>kościoły, sale koncertowe, domy kultury, festiwale</li>
           <li>formuły solowe i duetowe</li>
@@ -1052,7 +1147,7 @@ footer{
       <article class="offer-card">
         <div class="offer-tag">Śluby</div>
         <h3>Ceremonie ze spokojnym, czytelnym przebiegiem</h3>
-        <p>Muzyka do wejścia, przysięgi i wyjścia - dobrana pod konkretny przebieg ceremonii.</p>
+        <p>Tworzymy oprawę, która wspiera ceremonię i naturalnie prowadzi jej kolejne momenty.</p>
         <ul class="offer-list">
           <li>uroczystości kościelne i cywilne</li>
           <li>pomoc w wyborze repertuaru</li>
@@ -1065,9 +1160,9 @@ footer{
         <h3>Gościnnie z Karoliną Styszyńską</h3>
         <p>Dla par i organizatorów, którzy chcą szerszego składu z głosem.</p>
         <ul class="offer-list">
-          <li>dłuższy, bardziej rozbudowany program</li>
-          <li>utwory wokalne obok instrumentalnych</li>
-          <li>ta sama para muzyków na próbie i na ceremonii</li>
+          <li>bardziej rozbudowana dramaturgia ceremonii</li>
+          <li>większa paleta repertuarowa</li>
+          <li>spójna forma od początku do końca</li>
         </ul>
         <a class="offer-cta" href="guest-vocal-offer.pdf" target="_blank" rel="noopener">Zobacz PDF →</a>
       </article>
@@ -1085,7 +1180,7 @@ footer{
       <div class="media-copy">
         <div class="eyebrow">Multimedia</div>
         <h2>Posłuchaj, jak gramy.</h2>
-        <p>Nagranie z koncertu w kościele - zobaczcie i posłuchajcie, zanim się umówimy.</p>
+        <p>Każdy utwór ma swój kształt i swoje miejsce w całym programie.</p>
         <div class="media-links">
           <a class="media-link" href="/galeria/">Galeria zdjęć</a>
           <a class="media-link" href="/kalendarium/">Kalendarium</a>
@@ -1128,7 +1223,7 @@ footer{
       <article class="process-step">
         <div class="step-num">01</div>
         <h3>Pierwsze pytania</h3>
-        <p>Napisz datę, miejsce i charakter wydarzenia - odpowiadamy w ciągu 24 godzin.</p>
+        <p>Napisz datę, miejsce i charakter wydarzenia. Odpowiadamy tego samego dnia.</p>
       </article>
       <article class="process-step">
         <div class="step-num">02</div>
@@ -1138,7 +1233,7 @@ footer{
       <article class="process-step">
         <div class="step-num">03</div>
         <h3>Wydarzenie</h3>
-        <p>Przyjeżdżamy wcześniej, żeby sprawdzić akustykę i ustawienie mikrofonów na miejscu.</p>
+        <p>Przyjeżdżamy z wyprzedzeniem, sprawdzamy akustykę i jesteśmy gotowi na zmiany do ostatniej chwili.</p>
       </article>
       <article class="process-step">
         <div class="step-num">04</div>
@@ -1382,7 +1477,7 @@ window.addEventListener("DOMContentLoaded", () => {
         if (res.ok && data.ok) {
           form.innerHTML = `<div class="form-success">
             <strong>Wiadomość wysłana.</strong><br>
-            Odpowiadamy w ciągu 24 godzin.
+            Zazwyczaj odpowiadamy jeszcze tego samego dnia.
           </div>`;
           if (formNote) formNote.style.display = "none";
         } else {
