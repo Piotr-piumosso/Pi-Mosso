@@ -351,7 +351,7 @@ nav{
 .frontispiece-frame video{
   width:100%;height:100%;
   object-fit:cover;
-  filter:grayscale(.25) saturate(.85) contrast(1.03);
+  filter:none;
 }
 .frontispiece-caption{
   margin-top:12px;
@@ -411,7 +411,7 @@ section{
   min-height:420px;
   object-fit:cover;
   object-position:center top;
-  filter:grayscale(1) sepia(.35) hue-rotate(178deg) saturate(1.4) brightness(.94) contrast(1.04);
+  filter:none;
   transition:transform 6s ease;
   display:block;
 }
@@ -479,7 +479,7 @@ section{
   height:100%;
   object-fit:cover;
   object-position:center 35%;
-  filter:grayscale(1) sepia(.35) hue-rotate(178deg) saturate(1.4) brightness(.62) contrast(1.05);
+  filter:brightness(.58);
   transition:transform 8s ease;
 }
 .photo-break:hover img{transform:scale(1.03)}
@@ -581,7 +581,7 @@ section{
   inset:0;
   width:100%;height:100%;
   border:0;
-  filter:grayscale(.15) contrast(1.02);
+  filter:none;
 }
 .media-copy{
   border:1px solid var(--rule);
@@ -632,13 +632,13 @@ section{
 .gallery-grid figure video{
   width:100%;height:100%;
   object-fit:cover;
-  filter:saturate(.9) contrast(1.02);
+  filter:none;
   transition:transform .7s ease,filter .7s ease;
 }
 .gallery-grid figure:hover img,
 .gallery-grid figure:hover video{
   transform:scale(1.03);
-  filter:saturate(1) contrast(1.04);
+  filter:contrast(1.03);
 }
 
 /* ── PROCESS ── */
