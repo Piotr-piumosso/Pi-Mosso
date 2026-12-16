@@ -417,7 +417,7 @@ footer{padding:clamp(28px,4vw,52px) 0;border-top:1px solid var(--line)}
         <form id="contact-form">
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
             <label>Imię i nazwisko *<input name="name" required placeholder="Anna Kowalska"></label>
-            <label>Telefon *<input name="phone" type="tel" required placeholder="+48 600 000 000"></label>
+            <label>Telefon<input name="phone" type="tel" placeholder="+48 600 000 000"></label>
           </div>
           <label>E-mail<input name="email" type="email" placeholder="anna@email.pl"></label>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
@@ -490,7 +490,7 @@ if (form) {
     const fd = new FormData(form);
     const name  = fd.get("name")?.trim();
     const phone = fd.get("phone")?.trim();
-    if (!name || !phone) { alert("Podaj imię i numer telefonu."); return; }
+    if (!name || (!phone && !fd.get("email")?.trim())) { alert("Podaj imię oraz telefon albo e-mail, żebyśmy mogli odpowiedzieć."); return; }
     const submitBtn = form.querySelector("button[type='submit']");
     submitBtn.disabled = true;
     submitBtn.textContent = "Wysyłanie…";

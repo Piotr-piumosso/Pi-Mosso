@@ -158,8 +158,9 @@ export default {
     // ── Contact form (default — piumosso.pl) ──────────────────────────────────
     const name  = (payload.name  || "").trim();
     const phone = (payload.phone || "").trim();
-    if (!name || !phone) {
-      return new Response(JSON.stringify({ ok: false, error: "name and phone required" }), {
+    const email = (payload.email || "").trim();
+    if (!name || (!phone && !email)) {
+      return new Response(JSON.stringify({ ok: false, error: "name and phone or email required" }), {
         status: 422,
         headers: { ...corsHeaders, "Content-Type": "application/json" },
       });
@@ -180,7 +181,7 @@ export default {
           client_payload: {
             name:        name,
             phone:       phone,
-            email:       (payload.email      || "").trim(),
+            email:       email,
             eventType:   (payload.eventType  || "").trim(),
             city:        (payload.city       || "").trim(),
             eventDate:   (payload.eventDate  || "").trim(),

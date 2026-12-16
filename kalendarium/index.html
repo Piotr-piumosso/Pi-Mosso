@@ -154,12 +154,21 @@ function renderEvents(events){
     lbl.textContent = "Nadchodzące";
     wrap.appendChild(lbl);
     upcoming.forEach(e => wrap.appendChild(makeCard(e)));
+  } else {
+    // Brak terminów w kalendarzu: zaproszenie zamiast pustej sekcji
+    const p = document.createElement("p");
+    p.className = "note";
+    p.style.margin = "0 0 24px";
+    p.innerHTML = 'Nowe terminy dopisujemy na bieżąco. Jeśli chcesz zaprosić nas na koncert, napisz: <a href="mailto:kontakt@piumosso.pl">kontakt@piumosso.pl</a>';
+    wrap.appendChild(p);
   }
   if(past.length){
-    const lbl = document.createElement("h2");
-    lbl.style.marginTop = upcoming.length ? "32px" : "0";
-    lbl.textContent = "Archiwum";
-    wrap.appendChild(lbl);
+    if(upcoming.length){
+      const lbl = document.createElement("h2");
+      lbl.style.marginTop = "32px";
+      lbl.textContent = "Archiwum";
+      wrap.appendChild(lbl);
+    }
     past.forEach(e => wrap.appendChild(makeCard(e)));
   }
 }

@@ -1275,7 +1275,7 @@ footer{
     <div class="contact-grid" data-reveal>
       <div class="contact-copy">
         <div class="eyebrow">Kontakt</div>
-        <h2>Napisz do nas. Odpowiemy w ciągu 24 godzin.</h2>
+        <h2>Napisz do nas. Odpowiemy tego samego dnia.</h2>
         <p>Ślub, koncert, wydarzenie kulturalne — opisz co planujesz, a przygotujemy propozycję programu i wycenę.</p>
         <div class="contact-direct">
           <a href="mailto:kontakt@piumosso.pl">kontakt@piumosso.pl</a>
@@ -1309,18 +1309,18 @@ footer{
           <label>Skład / zakres
             <input type="text" name="budget" placeholder="Np. duet / trio z wokalem / organy solo">
           </label>
-          <label>Telefon *
-            <input type="tel" name="phone" required placeholder="+48 000 000 000">
+          <label>Telefon
+            <input type="tel" name="phone" placeholder="+48 000 000 000">
           </label>
           <label>E-mail
-            <input type="email" name="email" placeholder="opcjonalnie">
+            <input type="email" name="email" placeholder="adres@email.pl">
           </label>
           <label>Wiadomość
             <textarea name="message" placeholder="Opisz wydarzenie: termin, miejsce, cel, liczba gości, budżet (orientacyjnie)"></textarea>
           </label>
           <button type="submit" class="btn btn-primary">Wyślij zapytanie</button>
         </form>
-        <p class="form-note">Odpowiadamy w ciągu 24 godzin.</p>
+        <p class="form-note">Odpowiadamy tego samego dnia.</p>
       </div>
     </div>
   </div>
@@ -1452,8 +1452,8 @@ window.addEventListener("DOMContentLoaded", () => {
       const name      = fd.get("name")?.trim();
       const phone     = fd.get("phone")?.trim();
       const eventType = fd.get("eventType")?.trim();
-      if (!name || !phone) {
-        alert("Podaj imię i numer telefonu.");
+      if (!name || (!phone && !fd.get("email")?.trim())) {
+        alert("Podaj imię oraz telefon albo e-mail, żebyśmy mogli odpowiedzieć.");
         return;
       }
       const email     = fd.get("email")?.trim()     || "";
